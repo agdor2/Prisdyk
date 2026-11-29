@@ -1,8 +1,16 @@
 {
   "status": "ok",
   "source": "SweClockers",
-  "updatedAt": "2026-11-29T07:59:35.763195+00:00",
+  "updatedAt": "2026-11-29T16:59:02.702847+00:00",
   "items": [
+    {
+      "title": "Av: Manor",
+      "description": "<div><p>Produkt: Yubico YubiKey 5C NFC Säkerhetsnyckel<br />\nLänk: <a href=\"https://www.elgiganten.se/product/tjanster-tillbehor/diverse-tillbehor/yubico-yubikey-5c-nfc-sakerhetsnyckel-svart/1150119\">https://www.elgiganten.se/product/tjanster-tillbehor/diverse-...</a><br />\nKategori: Säkerhet<br />\nPris: 619kr</p><p>Finns även andra varianter samt vissa även i 2-pack (dock inte USB-C längre).</p></div>",
+      "content": "<div><p>Produkt: Yubico YubiKey 5C NFC Säkerhetsnyckel<br />\nLänk: <a href=\"https://www.elgiganten.se/product/tjanster-tillbehor/diverse-tillbehor/yubico-yubikey-5c-nfc-sakerhetsnyckel-svart/1150119\">https://www.elgiganten.se/product/tjanster-tillbehor/diverse-...</a><br />\nKategori: Säkerhet<br />\nPris: 619kr</p><p>Finns även andra varianter samt vissa även i 2-pack (dock inte USB-C längre).</p></div>",
+      "link": "https://www.sweclockers.com/forum/post/21336738",
+      "productUrl": "https://www.elgiganten.se/product/tjanster-tillbehor/diverse-tillbehor/yubico-yubikey-5c-nfc-sakerhetsnyckel-svart/1150119",
+      "pubDate": "Sun, 29 Nov 2026 17:41:58 +0100"
+    },
     {
       "title": "Av: Benedict",
       "description": "<div><p>Produkt: Xbox trådlös handkontroll - Shock Blue (Series S/X, X One, Windows, Android)<br />\nLänk: <a href=\"https://www.amazon.se/-/en/Xbox-trådlös-handkontroll-Shock-Blue/dp/B0F2N6R6WS/\">https://www.amazon.se/-/en/Xbox-trådlös-handkontroll-Shock-Bl...</a><br />\nKategori: Spel<br />\nPricerunner: <a href=\"https://www.pricerunner.se/pl/165-5293580/Spelkontroller/Microsoft-Xbox-Series-X-Wireless-Controller-Shock-Blue-priser\">https://www.pricerunner.se/pl/165-5293580/Spelkontroller/Micr...</a><br />\nPris: 525kr</p><p>Lägsta pris hitills? <br />\nKanske, men det kan bli ännu lägre om ni har 100 kr rabatt på ett köp över 500 kr, vilket en del (alla?) medlemmar har just nu?<br />\nJag fick den för 425 kr med rabatten.</p></div>",
@@ -239,14 +247,6 @@
       "productUrl": "https://dreamhack.com/stockholm/tickets/",
       "pubDate": "Sun, 22 Nov 2026 22:44:51 +0100",
       "image": "https://dreamhack.com/stockholm/wp-content/uploads/sites/25/2025/12/DH-Stockholm-SEO-2026.webp"
-    },
-    {
-      "title": "Av: zulbat",
-      "description": "<div><p>Billigaste på ett tag 6400mhz 64gb kit ddr5 men för dyrt på 10.685:-</p><p><a href=\"https://www.amazon.co.uk/gp/product/B0DSR14511\">https://www.amazon.co.uk/gp/product/B0DSR14511</a></p></div>",
-      "content": "<div><p>Billigaste på ett tag 6400mhz 64gb kit ddr5 men för dyrt på 10.685:-</p><p><a href=\"https://www.amazon.co.uk/gp/product/B0DSR14511\">https://www.amazon.co.uk/gp/product/B0DSR14511</a></p></div>",
-      "link": "https://www.sweclockers.com/forum/post/21331258",
-      "productUrl": "https://www.amazon.co.uk/gp/product/B0DSR14511",
-      "pubDate": "Sun, 22 Nov 2026 18:50:14 +0100"
     }
   ]
 }
