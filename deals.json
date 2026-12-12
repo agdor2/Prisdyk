@@ -1,8 +1,16 @@
 {
   "status": "ok",
   "source": "SweClockers",
-  "updatedAt": "2026-12-11T21:30:09.580262+00:00",
+  "updatedAt": "2026-12-12T11:32:15.925070+00:00",
   "items": [
+    {
+      "title": "Av: Skottskadad",
+      "description": "<div><p>Produkt: Zelda Ocarina of time <br />\nLänk: <a href=\"https://amzn.eu/d/05YLCXmL\">https://amzn.eu/d/05YLCXmL</a><br />\nKategori: Spel Switch 2<br />\nPrisGeek: <a href=\"https://prisgeek.se/produkt/106579/nintendo-the-legend-of-zelda-ocarina-of-time-nsw2\">https://prisgeek.se/produkt/106579/nintendo-the-legend-of-zel...</a><br />\nPris: 708kr</p><p>Kan man leva med en tysk åldersmärkning på omslaget så är det ett bra pris.</p></div>",
+      "content": "<div><p>Produkt: Zelda Ocarina of time <br />\nLänk: <a href=\"https://amzn.eu/d/05YLCXmL\">https://amzn.eu/d/05YLCXmL</a><br />\nKategori: Spel Switch 2<br />\nPrisGeek: <a href=\"https://prisgeek.se/produkt/106579/nintendo-the-legend-of-zelda-ocarina-of-time-nsw2\">https://prisgeek.se/produkt/106579/nintendo-the-legend-of-zel...</a><br />\nPris: 708kr</p><p>Kan man leva med en tysk åldersmärkning på omslaget så är det ett bra pris.</p></div>",
+      "link": "https://www.sweclockers.com/forum/post/21344984",
+      "productUrl": "https://amzn.eu/d/05YLCXmL",
+      "pubDate": "Sat, 12 Dec 2026 08:42:23 +0100"
+    },
     {
       "title": "Av: Cido",
       "description": "<div><p><del>Produkt: Kingston Fury Beast 64GB (2x32GB) / 5200MHz / DDR5 / CL36<br />\nLänk: <a href=\"https://www.webhallen.com/se/product/358160-Kingston-Fury-Beast-64GB-2x32GB-5200MHz-DDR5-CL36-KF552C36BBEK2-64\">https://www.webhallen.com/se/product/358160-Kingston-Fury-Bea...</a><br />\nKategori: RAM-minne<br />\nPrisGeek: <a href=\"https://prisgeek.se/produkt/559111/kingston-fury-beast-64gb-2x32gb-5200mhz-ddr5-cl36-kf552c36bbek2-64\">https://prisgeek.se/produkt/559111/kingston-fury-beast-64gb-2...</a><br />\nPris: 2439kr</del></p><p><del>OBS! Endast 1 st kvar i Farsta Centrum och kan endast köpas i butik. De öppnar kl. 10.00 idag!</del></p><p>Edit: Erbjudandet är borta nu!</p></div>",
@@ -241,15 +249,6 @@
       "link": "https://www.sweclockers.com/forum/post/21335831",
       "productUrl": "https://www.inet.se/produkt/5415349/asus-geforce-rtx-5060-ti-8gb-dual-oc",
       "pubDate": "Sat, 28 Nov 2026 12:50:40 +0100"
-    },
-    {
-      "title": "Av: emopingvin",
-      "description": "<div><p>Produkt: Bitdefender Total Security  5 enheter / 1år<br />\nLänk: <a href=\"https://www.fanatical.com/en/software/bitdefender-total-security\">https://www.fanatical.com/en/software/bitdefender-total-secur...</a><br />\nPris: 229kr</p></div>",
-      "content": "<div><p>Produkt: Bitdefender Total Security  5 enheter / 1år<br />\nLänk: <a href=\"https://www.fanatical.com/en/software/bitdefender-total-security\">https://www.fanatical.com/en/software/bitdefender-total-secur...</a><br />\nPris: 229kr</p></div>",
-      "link": "https://www.sweclockers.com/forum/post/21335629",
-      "productUrl": "https://www.fanatical.com/en/software/bitdefender-total-security",
-      "pubDate": "Sat, 28 Nov 2026 01:26:12 +0100",
-      "image": "https://cdn-ext.fanatical.com/production/product/1280x720/93f67d34-77cd-4f35-b732-327a0cb35ec3.jpeg"
     }
   ]
 }
