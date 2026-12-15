@@ -1,8 +1,16 @@
 {
   "status": "ok",
   "source": "SweClockers",
-  "updatedAt": "2026-12-14T08:19:18.268649+00:00",
+  "updatedAt": "2026-12-15T05:43:50.974182+00:00",
   "items": [
+    {
+      "title": "Av: Eldarion",
+      "description": "<div><p>Produkt: ASUS ROG Zephyrus G14 Core Ultra 9 386H/32/1TB/5070 Ti<br />\nKategori: Datorer<br />\nLänk: <a href=\"https://www.webhallen.com/se/product/394559-ASUS-ROG-Zephyrus-G14-GU405AR-14\">https://www.webhallen.com/se/product/394559-ASUS-ROG-Zephyrus...</a><br />\nPrisgeek: N/A<br />\nPris: 31999</p><p>Kanske inget superfynd, och jag har svårt att förlika med mig priserna såsom dom ser ut numera - men är man på jakt efter en riktigt vass och portabel bärbar dator? Kan vara något!</p><p>Jag slog själv till, med ett par brasklappar 1) Leverans, när? 2) &quot;Laddare ingår ej&quot;, öh va? Det låter absurt. :-)</p></div>",
+      "content": "<div><p>Produkt: ASUS ROG Zephyrus G14 Core Ultra 9 386H/32/1TB/5070 Ti<br />\nKategori: Datorer<br />\nLänk: <a href=\"https://www.webhallen.com/se/product/394559-ASUS-ROG-Zephyrus-G14-GU405AR-14\">https://www.webhallen.com/se/product/394559-ASUS-ROG-Zephyrus...</a><br />\nPrisgeek: N/A<br />\nPris: 31999</p><p>Kanske inget superfynd, och jag har svårt att förlika med mig priserna såsom dom ser ut numera - men är man på jakt efter en riktigt vass och portabel bärbar dator? Kan vara något!</p><p>Jag slog själv till, med ett par brasklappar 1) Leverans, när? 2) &quot;Laddare ingår ej&quot;, öh va? Det låter absurt. :-)</p></div>",
+      "link": "https://www.sweclockers.com/forum/post/21346470",
+      "productUrl": "https://www.webhallen.com/se/product/394559-ASUS-ROG-Zephyrus-G14-GU405AR-14",
+      "pubDate": "Mon, 14 Dec 2026 16:22:24 +0100"
+    },
     {
       "title": "Av: Lindhan",
       "description": "<div><p>Produkt: TP-Link AX72 Pro<br />\nLänk: <a href=\"https://www.amazon.se/dp/B0BNYSG686\">https://www.amazon.se/dp/B0BNYSG686</a><br />\nKategori: Nätverk<br />\nPrisGeek: <a href=\"https://prisgeek.se/produkt/148511/tp-link-archer-ax72-pro-ax5400-multi-gigabit-wifi-6-router-wireless-router-wi-fi-6\">https://prisgeek.se/produkt/148511/tp-link-archer-ax72-pro-ax...</a><br />\nPris: 999kr</p></div>",
@@ -241,14 +249,6 @@
       "productUrl": "https://prisgeek.se/produkt/177943/r-de-podmic-gamers-och-streamers-paket",
       "pubDate": "Mon, 30 Nov 2026 20:42:16 +0100",
       "image": "https://butiksbild.prisgeek.se/5360f444-d483-489f-9790-cc14077cb707.jpg"
-    },
-    {
-      "title": "Av: Ugga",
-      "description": "<div><p>Produkt: Sony INZONE H6 Air<br />\nLänk: <a href=\"https://www.sony.se/gaming-gear/products/inzone-h6-air\">https://www.sony.se/gaming-gear/products/inzone-h6-air</a><br />\nKategori: Headset<br />\nPrisgeek: <a href=\"https://prisgeek.se/produkt/151866/sony-inzone-h6-air-gaming-headset-med-oppen-baksida-svart\">https://prisgeek.se/produkt/151866/sony-inzone-h6-air-gaming-...</a><br />\nPris: 1 351,50 kr med Mecenat alumni/benify-kod.</p></div>",
-      "content": "<div><p>Produkt: Sony INZONE H6 Air<br />\nLänk: <a href=\"https://www.sony.se/gaming-gear/products/inzone-h6-air\">https://www.sony.se/gaming-gear/products/inzone-h6-air</a><br />\nKategori: Headset<br />\nPrisgeek: <a href=\"https://prisgeek.se/produkt/151866/sony-inzone-h6-air-gaming-headset-med-oppen-baksida-svart\">https://prisgeek.se/produkt/151866/sony-inzone-h6-air-gaming-...</a><br />\nPris: 1 351,50 kr med Mecenat alumni/benify-kod.</p></div>",
-      "link": "https://www.sweclockers.com/forum/post/21337274",
-      "productUrl": "https://www.sony.se/gaming-gear/products/inzone-h6-air",
-      "pubDate": "Mon, 30 Nov 2026 14:08:00 +0100"
     }
   ]
 }
