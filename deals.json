@@ -1,8 +1,16 @@
 {
   "status": "ok",
   "source": "SweClockers",
-  "updatedAt": "2026-12-21T09:46:27.473173+00:00",
+  "updatedAt": "2026-12-21T19:33:20.582004+00:00",
   "items": [
+    {
+      "title": "Av: Skottskadad",
+      "description": "<div><p>Produkt: GTA VI - Xbox Series X/S och Playstation 5</p><p>Länk: <a href=\"https://www.elgiganten.se/product/gaming/spel/gta-6-grand-theft-auto-vi-xbox-series-x/1119042\">https://www.elgiganten.se/product/gaming/spel/gta-6-grand-the...</a><br />\nKategori: Spel <br />\nPrisjakt: <a href=\"https://www.prisjakt.nu/produkt.php?p=12693146\">https://www.prisjakt.nu/produkt.php?p=12693146</a><br />\nPris: 799:-</p><p>Första rean jag sett på spelet som vann GotY på Game Awards. Kräver medlemskap i Elgigantens kundklubb.</p></div>",
+      "content": "<div><p>Produkt: GTA VI - Xbox Series X/S och Playstation 5</p><p>Länk: <a href=\"https://www.elgiganten.se/product/gaming/spel/gta-6-grand-theft-auto-vi-xbox-series-x/1119042\">https://www.elgiganten.se/product/gaming/spel/gta-6-grand-the...</a><br />\nKategori: Spel <br />\nPrisjakt: <a href=\"https://www.prisjakt.nu/produkt.php?p=12693146\">https://www.prisjakt.nu/produkt.php?p=12693146</a><br />\nPris: 799:-</p><p>Första rean jag sett på spelet som vann GotY på Game Awards. Kräver medlemskap i Elgigantens kundklubb.</p></div>",
+      "link": "https://www.sweclockers.com/forum/post/21350829",
+      "productUrl": "https://www.elgiganten.se/product/gaming/spel/gta-6-grand-theft-auto-vi-xbox-series-x/1119042",
+      "pubDate": "Mon, 21 Dec 2026 15:56:45 +0100"
+    },
     {
       "title": "Av: DunderFarre",
       "description": "<div><p>Produkt: gratis värdecheck på Inet genom McDonalds appen<br />\nKategori: värdecheck<br />\nPris:0kr</p><p>I dagens julkalender lucka på McDonalds får alla som öppnar en lucka en 100kr värdecheck som funkar vid ett köp på minst 500kr, gäller även rabatterade produkter. Vi är 3 individer som öppnat och alla har fått den, så jag tror alla får den. God jul!</p></div>",
@@ -237,15 +245,6 @@
       "link": "https://www.sweclockers.com/forum/post/21338540",
       "productUrl": "https://www.webhallen.com/se/product/401685-Logitech-G-PRO-X3-SUPERSTRIKE-tradlos-gamingmus-Svart",
       "pubDate": "Wed, 02 Dec 2026 10:05:50 +0100"
-    },
-    {
-      "title": "Av: Mellomgardet",
-      "description": "<div><p>Produkt: Google Pixel 11 Pro<br />\nLänk: <a href=\"https://www.fello.se/mobiltelefoner/google/google-pixel-11-pro/\">https://www.fello.se/mobiltelefoner/google/google-pixel-11-pr...</a><br />\nKategori: Mobil &amp; Wearables<br />\nPrisGeek: <a href=\"https://prisgeek.se/produkt/183560/google-pixel-11-pro-256gb-12gb-obsidian\">https://prisgeek.se/produkt/183560/google-pixel-11-pro-256gb-...</a><br />\nPris: 7184kr</p><p>Både direktbetalning och räntefri avbetalning finns. 7164kr för mobilen + 20kr för en månads abonnemang, ingen bindningstid.</p></div>",
-      "content": "<div><p>Produkt: Google Pixel 11 Pro<br />\nLänk: <a href=\"https://www.fello.se/mobiltelefoner/google/google-pixel-11-pro/\">https://www.fello.se/mobiltelefoner/google/google-pixel-11-pr...</a><br />\nKategori: Mobil &amp; Wearables<br />\nPrisGeek: <a href=\"https://prisgeek.se/produkt/183560/google-pixel-11-pro-256gb-12gb-obsidian\">https://prisgeek.se/produkt/183560/google-pixel-11-pro-256gb-...</a><br />\nPris: 7184kr</p><p>Både direktbetalning och räntefri avbetalning finns. 7164kr för mobilen + 20kr för en månads abonnemang, ingen bindningstid.</p></div>",
-      "link": "https://www.sweclockers.com/forum/post/21338529",
-      "productUrl": "https://www.fello.se/mobiltelefoner/google/google-pixel-11-pro/",
-      "pubDate": "Wed, 02 Dec 2026 09:53:32 +0100",
-      "image": "https://www.fello.se/images/fello-og-image.png"
     }
   ]
 }
