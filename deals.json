@@ -1,8 +1,16 @@
 {
   "status": "ok",
   "source": "SweClockers",
-  "updatedAt": "2026-12-21T19:33:20.582004+00:00",
+  "updatedAt": "2026-12-22T01:54:18.765709+00:00",
   "items": [
+    {
+      "title": "Av: mortez",
+      "description": "<div><p>Produkt: Andersson Bärbar Högtalare BHS-B200<br />\nLänk: <a href=\"https://www.netonnet.se/art/ljud/hogtalare/bluetooth-hogtalare/andersson-bhs-b200-black/1061476.13770/\">https://www.netonnet.se/art/ljud/hogtalare/bluetooth-hogtalar...</a><br />\nKategori: Högtalare<br />\nPrisGeek: <a href=\"https://prisgeek.se/produkt/151600/andersson-barbar-hogtalare-bhs-b200\">https://prisgeek.se/produkt/151600/andersson-barbar-hogtalare...</a><br />\nPris: 49kr</p></div>",
+      "content": "<div><p>Produkt: Andersson Bärbar Högtalare BHS-B200<br />\nLänk: <a href=\"https://www.netonnet.se/art/ljud/hogtalare/bluetooth-hogtalare/andersson-bhs-b200-black/1061476.13770/\">https://www.netonnet.se/art/ljud/hogtalare/bluetooth-hogtalar...</a><br />\nKategori: Högtalare<br />\nPrisGeek: <a href=\"https://prisgeek.se/produkt/151600/andersson-barbar-hogtalare-bhs-b200\">https://prisgeek.se/produkt/151600/andersson-barbar-hogtalare...</a><br />\nPris: 49kr</p></div>",
+      "link": "https://www.sweclockers.com/forum/post/21351002",
+      "productUrl": "https://www.netonnet.se/art/ljud/hogtalare/bluetooth-hogtalare/andersson-bhs-b200-black/1061476.13770/",
+      "pubDate": "Mon, 21 Dec 2026 21:21:29 +0100"
+    },
     {
       "title": "Av: Skottskadad",
       "description": "<div><p>Produkt: GTA VI - Xbox Series X/S och Playstation 5</p><p>Länk: <a href=\"https://www.elgiganten.se/product/gaming/spel/gta-6-grand-theft-auto-vi-xbox-series-x/1119042\">https://www.elgiganten.se/product/gaming/spel/gta-6-grand-the...</a><br />\nKategori: Spel <br />\nPrisjakt: <a href=\"https://www.prisjakt.nu/produkt.php?p=12693146\">https://www.prisjakt.nu/produkt.php?p=12693146</a><br />\nPris: 799:-</p><p>Första rean jag sett på spelet som vann GotY på Game Awards. Kräver medlemskap i Elgigantens kundklubb.</p></div>",
@@ -237,14 +245,6 @@
       "link": "https://www.sweclockers.com/forum/post/21338747",
       "productUrl": "https://www.amazon.se/-/en/gp/product/B0GTQLV63W/=1",
       "pubDate": "Wed, 02 Dec 2026 14:18:59 +0100"
-    },
-    {
-      "title": "Av: napahlm",
-      "description": "<div><p>Produkt: Logitech G PRO X3 Superstrike<br />\nLänk: <a href=\"https://www.webhallen.com/se/product/401685-Logitech-G-PRO-X3-SUPERSTRIKE-tradlos-gamingmus-Svart\">https://www.webhallen.com/se/product/401685-Logitech-G-PRO-X3...</a><br />\nKategori: Gamingmus<br />\nPrisjakt <a href=\"https://www.prisjakt.nu/produkt.php?p=17004412\">https://www.prisjakt.nu/produkt.php?p=17004412</a><br />\nPris: 1799kr (100 stycken i dagens lucka)</p></div>",
-      "content": "<div><p>Produkt: Logitech G PRO X3 Superstrike<br />\nLänk: <a href=\"https://www.webhallen.com/se/product/401685-Logitech-G-PRO-X3-SUPERSTRIKE-tradlos-gamingmus-Svart\">https://www.webhallen.com/se/product/401685-Logitech-G-PRO-X3...</a><br />\nKategori: Gamingmus<br />\nPrisjakt <a href=\"https://www.prisjakt.nu/produkt.php?p=17004412\">https://www.prisjakt.nu/produkt.php?p=17004412</a><br />\nPris: 1799kr (100 stycken i dagens lucka)</p></div>",
-      "link": "https://www.sweclockers.com/forum/post/21338540",
-      "productUrl": "https://www.webhallen.com/se/product/401685-Logitech-G-PRO-X3-SUPERSTRIKE-tradlos-gamingmus-Svart",
-      "pubDate": "Wed, 02 Dec 2026 10:05:50 +0100"
     }
   ]
 }
