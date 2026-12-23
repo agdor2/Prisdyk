@@ -1,8 +1,17 @@
 {
   "status": "ok",
   "source": "SweClockers",
-  "updatedAt": "2026-12-23T09:12:01.978279+00:00",
+  "updatedAt": "2026-12-23T16:44:02.532493+00:00",
   "items": [
+    {
+      "title": "Av: milkshake91",
+      "description": "<div><p>Produkt: 100 kr rabatt på retrospel och konsoler<br />\nSida: <a href=\"https://www.retroplay.se\">https://www.retroplay.se</a><br />\nKategori: Rabattkod<br />\nRabattkod: zelda100<br />\nKälla: <a href=\"https://kod-kollen.se/rabattkod/retroplay\">Från tips-sida</a></p><p>Avser 100 kr rabatt hos Retroplay. Verkar gälla samtliga produkter vad jag kan se.</p></div>",
+      "content": "<div><p>Produkt: 100 kr rabatt på retrospel och konsoler<br />\nSida: <a href=\"https://www.retroplay.se\">https://www.retroplay.se</a><br />\nKategori: Rabattkod<br />\nRabattkod: zelda100<br />\nKälla: <a href=\"https://kod-kollen.se/rabattkod/retroplay\">Från tips-sida</a></p><p>Avser 100 kr rabatt hos Retroplay. Verkar gälla samtliga produkter vad jag kan se.</p></div>",
+      "link": "https://www.sweclockers.com/forum/post/21351858",
+      "productUrl": "https://www.retroplay.se",
+      "pubDate": "Wed, 23 Dec 2026 14:36:52 +0100",
+      "image": "https://lh3.googleusercontent.com/BqeaYnX0XBiBKUrHVg8zhzTeRG6_YEvmJ3Be9ni4Z2xKNwrG8S9wEwtnBxwqLcHO-z8BUHBRsVi3DrzqbER-AHmDcTqIGu6pNQ=rw-l80-w300-h76"
+    },
     {
       "title": "Av: Emer06",
       "description": "<div><p>Produkt: Palit GeForce RTX 5070 Ti GamingPro OC<br />\nLänk: <a href=\"https://www.amazon.se/PALIT-GeForce-5070-GamingPro-V1OC/dp/B0F9JM8Q78\">https://www.amazon.se/PALIT-GeForce-5070-GamingPro-V1OC/dp/B0...</a><br />\nKategori: Grafikkort<br />\nPrisGeek: <a href=\"https://prisgeek.se/produkt/113108/palit-geforce-rtx-5070-ti-gamingpro-s-oc-16gb-grafikkort\">https://prisgeek.se/produkt/113108/palit-geforce-rtx-5070-ti-...</a><br />\nPris: 11640kr</p></div>",
@@ -236,15 +245,6 @@
       "link": "https://www.sweclockers.com/forum/post/21339396",
       "productUrl": "https://www.amazon.se/XFX-Radeon-9070XT-Triple-Gaming/dp/B0GVFW17D8/ref=sr_1_3?crid=JVP17USG3J07&dib=eyJ2IjoiMSJ9.iDKvKMyJ11mFaM_eNQ8XUUu85vG-LbBfwnVgLl-WKH1IYC_EQo2LBimtnEz0WQe6eFORj5WrZYUt0COedUMf2umkpNRs0ZM59relbKQzsff-pSNTaVS1p6EBfHH7pU90uMzQKJSIGvHHgSFPoeL5EJa0FeY237sUuQwl_65Ij3HL0N53aUptqT7gcYHnYmlHarLOCIdgBB96G9oQjr45BsRI2ad0Xzrn07cfVWlRnkCp61qhxsdDRa7w_ueOB3CFDupn9UJzl_SmVnrUApghsxnl4XqNHhzRb2nwSI3iD6A.3rAA-7fBgHGsRrY9s5-5WYxPBxN8ScptRSaJVzjlD24&dib_tag=se&keywords=RX+9070+XT&qid=1796302753&sprefix=rx+9070+xt%2Caps%2C113&sr=8-3",
       "pubDate": "Thu, 03 Dec 2026 14:14:30 +0100"
-    },
-    {
-      "title": "Av: andreasa64",
-      "description": "<div><p>Produkt: Sennheiser HDB 630<br />\nLänk: <a href=\"https://www.hifiklubben.se/sennheiser-hdb-630-traadlost-headset/senhdb630bk/\">https://www.hifiklubben.se/sennheiser-hdb-630-traadlost-heads...</a><br />\nKategori: Hörlurar<br />\nPrisjakt <a href=\"https://www.prisjakt.nu/produkt.php?p=15560782\">https://www.prisjakt.nu/produkt.php?p=15560782</a><br />\nPris: 4 499:-</p></div>",
-      "content": "<div><p>Produkt: Sennheiser HDB 630<br />\nLänk: <a href=\"https://www.hifiklubben.se/sennheiser-hdb-630-traadlost-headset/senhdb630bk/\">https://www.hifiklubben.se/sennheiser-hdb-630-traadlost-heads...</a><br />\nKategori: Hörlurar<br />\nPrisjakt <a href=\"https://www.prisjakt.nu/produkt.php?p=15560782\">https://www.prisjakt.nu/produkt.php?p=15560782</a><br />\nPris: 4 499:-</p></div>",
-      "link": "https://www.sweclockers.com/forum/post/21339284",
-      "productUrl": "https://www.hifiklubben.se/sennheiser-hdb-630-traadlost-headset/senhdb630bk/",
-      "pubDate": "Thu, 03 Dec 2026 10:42:40 +0100",
-      "image": "https://images.hifiklubben.com/image/99ab6cc3-3f92-4a74-83c4-e43a87d97365/pdp_h/senhdb630.jpg"
     }
   ]
 }
