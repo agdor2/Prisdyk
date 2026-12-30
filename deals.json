@@ -1,8 +1,17 @@
 {
   "status": "ok",
   "source": "SweClockers",
-  "updatedAt": "2026-12-29T19:14:28.687839+00:00",
+  "updatedAt": "2026-12-30T00:49:38.540341+00:00",
   "items": [
+    {
+      "title": "Av: underwatch",
+      "description": "<div><p>De här måste väl ända ses som en hyfsad bra deal?</p><p>Motorola Edge 70 Fusion 512GB Pantone Shilouette 99kr i 36 månader hos hallon = 3564kr som kan betalas direkt hos hallon då de inte har någon bindningstid</p><p>Följande spec Snapdragon 7s Gen 3, 5200 mah batteri, 512gb lagringsutrymme och 8gb ram!  Priset gäller tom 2027.01.31</p><p><a href=\"https://www.hallon.se/mobiler/mobiltelefoner/motorola-edge-70-fusion?farg=Pantone+Shilouette&amp;storlek=512GB\">https://www.hallon.se/mobiler/mobiltelefoner/motorola-edge-70...</a></p></div>",
+      "content": "<div><p>De här måste väl ända ses som en hyfsad bra deal?</p><p>Motorola Edge 70 Fusion 512GB Pantone Shilouette 99kr i 36 månader hos hallon = 3564kr som kan betalas direkt hos hallon då de inte har någon bindningstid</p><p>Följande spec Snapdragon 7s Gen 3, 5200 mah batteri, 512gb lagringsutrymme och 8gb ram!  Priset gäller tom 2027.01.31</p><p><a href=\"https://www.hallon.se/mobiler/mobiltelefoner/motorola-edge-70-fusion?farg=Pantone+Shilouette&amp;storlek=512GB\">https://www.hallon.se/mobiler/mobiltelefoner/motorola-edge-70...</a></p></div>",
+      "link": "https://www.sweclockers.com/forum/post/21355352",
+      "productUrl": "https://www.hallon.se/mobiler/mobiltelefoner/motorola-edge-70-fusion?farg=Pantone+Shilouette&storlek=512GB",
+      "pubDate": "Wed, 30 Dec 2026 01:15:32 +0100",
+      "image": "https://www.hallon.se/cms/media/wu5m21bl/motorla-edge-70-fusion.jpg"
+    },
     {
       "title": "Av: UteblivenBetalning",
       "description": "<div><p>Produkt: Acer Intel Arc B580 12GB Nitro OC (Fyndvara)<br />\nLänk: <a href=\"https://www.inet.se/produkt/x258999/acer-arc-b580-12gb-nitro-oc\">https://www.inet.se/produkt/x258999/acer-arc-b580-12gb-nitro-...</a><br />\nKategori: Gaming<br />\nPrisGeek: <a href=\"https://prisgeek.se/sok?q=b580\">https://prisgeek.se/sok?q=b580</a><br />\n<del>Pris: 2998 kr som GULD medlem på inet, 3320kr utan konto</del></p><p>Ganska bra pris i dagen klimat får man ändå säga</p><p>EDIT: Slutsåld</p></div>",
@@ -236,14 +245,6 @@
       "link": "https://www.sweclockers.com/forum/post/21343069",
       "productUrl": "https://www.webhallen.com/se/product/399601-Rayman-Legends-Retold-Launch-Edition-PS5",
       "pubDate": "Wed, 09 Dec 2026 14:24:57 +0100"
-    },
-    {
-      "title": "Av: ErikDah",
-      "description": "<div><p>Dagens lucka hos Inet.<br />\nProdukt: Fractal Design Meshify 3 RGB Vit<br />\nLänk: <a href=\"https://www.inet.se/produkt/6906703/fractal-design-meshify-3-rgb-vit-julkalender\">https://www.inet.se/produkt/6906703/fractal-design-meshify-3-...</a><br />\nKategori: Chassi<br />\nPrisGeek: <a href=\"https://priser.sweclockers.com/produkt/131484/fractal-design-meshify-3-rgb-vit\">https://priser.sweclockers.com/produkt/131484/fractal-design-...</a><br />\nPris: 799kr</p></div>",
-      "content": "<div><p>Dagens lucka hos Inet.<br />\nProdukt: Fractal Design Meshify 3 RGB Vit<br />\nLänk: <a href=\"https://www.inet.se/produkt/6906703/fractal-design-meshify-3-rgb-vit-julkalender\">https://www.inet.se/produkt/6906703/fractal-design-meshify-3-...</a><br />\nKategori: Chassi<br />\nPrisGeek: <a href=\"https://priser.sweclockers.com/produkt/131484/fractal-design-meshify-3-rgb-vit\">https://priser.sweclockers.com/produkt/131484/fractal-design-...</a><br />\nPris: 799kr</p></div>",
-      "link": "https://www.sweclockers.com/forum/post/21342850",
-      "productUrl": "https://www.inet.se/produkt/6906703/fractal-design-meshify-3-rgb-vit-julkalender",
-      "pubDate": "Wed, 09 Dec 2026 10:27:47 +0100"
     }
   ]
 }
